@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /Volumes/SAMSUMG_128/withWook/MeetLAB/.claude/git-sync.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
